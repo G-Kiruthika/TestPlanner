@@ -1,0 +1,666 @@
+[
+  {
+    "assignment_summary": {
+      "total_reviews_processed": 200,
+      "total_categories_used": 9
+    },
+    "categorized_reviews": [
+      {
+        "category_name": "User Interface & Experience",
+        "category_summary": "Feedback related to the design, layout, navigation, and overall usability of the product interface.",
+        "assigned_reviews": [
+          {
+            "review_id": "1",
+            "review_text": "The app layout is clean and easy to navigate."
+          },
+          {
+            "review_id": "12",
+            "review_text": "I wish the buttons were larger, sometimes hard to tap."
+          },
+          {
+            "review_id": "23",
+            "review_text": "The color scheme is pleasant and not overwhelming."
+          },
+          {
+            "review_id": "34",
+            "review_text": "Menus are confusing, took me a while to find settings."
+          },
+          {
+            "review_id": "45",
+            "review_text": "Animations are smooth and make the experience enjoyable."
+          },
+          {
+            "review_id": "56",
+            "review_text": "Font size is too small on my device."
+          },
+          {
+            "review_id": "67",
+            "review_text": "Love the dark mode option."
+          },
+          {
+            "review_id": "78",
+            "review_text": "Some icons are not intuitive."
+          },
+          {
+            "review_id": "89",
+            "review_text": "The onboarding screens are helpful."
+          },
+          {
+            "review_id": "100",
+            "review_text": "Wish there was a tutorial for new users."
+          },
+          {
+            "review_id": "111",
+            "review_text": "The interface feels outdated compared to competitors."
+          },
+          {
+            "review_id": "122",
+            "review_text": "Transitions between screens are laggy."
+          },
+          {
+            "review_id": "133",
+            "review_text": "Easy to find what I need, great job!"
+          },
+          {
+            "review_id": "144",
+            "review_text": "The search bar is hidden, should be more prominent."
+          },
+          {
+            "review_id": "155",
+            "review_text": "Overall, the UI is intuitive and user-friendly."
+          }
+        ]
+      },
+      {
+        "category_name": "Performance & Reliability",
+        "category_summary": "Comments about app speed, crashes, bugs, stability, and overall reliability.",
+        "assigned_reviews": [
+          {
+            "review_id": "2",
+            "review_text": "App crashes every time I try to upload a photo."
+          },
+          {
+            "review_id": "13",
+            "review_text": "Loads quickly and rarely freezes."
+          },
+          {
+            "review_id": "24",
+            "review_text": "Sometimes the app hangs on the login screen."
+          },
+          {
+            "review_id": "35",
+            "review_text": "Battery drains fast when using this app."
+          },
+          {
+            "review_id": "46",
+            "review_text": "No major bugs, works as expected."
+          },
+          {
+            "review_id": "57",
+            "review_text": "Had to restart my phone after the app froze."
+          },
+          {
+            "review_id": "68",
+            "review_text": "Updates have improved stability a lot."
+          },
+          {
+            "review_id": "79",
+            "review_text": "App is slow on older devices."
+          },
+          {
+            "review_id": "90",
+            "review_text": "Never had any issues with reliability."
+          },
+          {
+            "review_id": "101",
+            "review_text": "Crashes occasionally when switching tabs."
+          },
+          {
+            "review_id": "112",
+            "review_text": "Performance is top-notch."
+          },
+          {
+            "review_id": "123",
+            "review_text": "App feels sluggish after recent update."
+          },
+          {
+            "review_id": "134",
+            "review_text": "No crashes, very stable."
+          },
+          {
+            "review_id": "145",
+            "review_text": "Sometimes notifications don't arrive."
+          },
+          {
+            "review_id": "156",
+            "review_text": "App freezes if left open for too long."
+          }
+        ]
+      },
+      {
+        "category_name": "Features & Functionality",
+        "category_summary": "Feedback on specific features, missing functionality, or suggestions for new features.",
+        "assigned_reviews": [
+          {
+            "review_id": "3",
+            "review_text": "Would love to see a calendar integration."
+          },
+          {
+            "review_id": "14",
+            "review_text": "The chat feature is very useful."
+          },
+          {
+            "review_id": "25",
+            "review_text": "Missing the ability to export data."
+          },
+          {
+            "review_id": "36",
+            "review_text": "Wish there was a way to customize notifications."
+          },
+          {
+            "review_id": "47",
+            "review_text": "The filter options are great."
+          },
+          {
+            "review_id": "58",
+            "review_text": "Needs more sharing options."
+          },
+          {
+            "review_id": "69",
+            "review_text": "The new update added some cool features."
+          },
+          {
+            "review_id": "80",
+            "review_text": "Would be nice to have offline mode."
+          },
+          {
+            "review_id": "91",
+            "review_text": "Feature set is impressive."
+          },
+          {
+            "review_id": "102",
+            "review_text": "Can't find the export button."
+          },
+          {
+            "review_id": "113",
+            "review_text": "Would like to see more integrations."
+          },
+          {
+            "review_id": "124",
+            "review_text": "Some features are hard to discover."
+          },
+          {
+            "review_id": "135",
+            "review_text": "Love the new dashboard."
+          },
+          {
+            "review_id": "146",
+            "review_text": "Missing multi-language support."
+          },
+          {
+            "review_id": "157",
+            "review_text": "Feature requests are listened to, thanks!"
+          }
+        ]
+      },
+      {
+        "category_name": "Customer Support",
+        "category_summary": "Experiences with helpdesk, response times, helpfulness, and support resources.",
+        "assigned_reviews": [
+          {
+            "review_id": "4",
+            "review_text": "Support team was quick to resolve my issue."
+          },
+          {
+            "review_id": "15",
+            "review_text": "No response from customer service."
+          },
+          {
+            "review_id": "26",
+            "review_text": "Help center articles are very helpful."
+          },
+          {
+            "review_id": "37",
+            "review_text": "Had to wait days for a reply."
+          },
+          {
+            "review_id": "48",
+            "review_text": "Live chat support is excellent."
+          },
+          {
+            "review_id": "59",
+            "review_text": "Support staff is knowledgeable."
+          },
+          {
+            "review_id": "70",
+            "review_text": "Wish there was phone support."
+          },
+          {
+            "review_id": "81",
+            "review_text": "Support tickets are handled efficiently."
+          },
+          {
+            "review_id": "92",
+            "review_text": "Customer service is friendly."
+          },
+          {
+            "review_id": "103",
+            "review_text": "Support portal is confusing."
+          },
+          {
+            "review_id": "114",
+            "review_text": "No help for my specific issue."
+          },
+          {
+            "review_id": "125",
+            "review_text": "Support team went above and beyond."
+          },
+          {
+            "review_id": "136",
+            "review_text": "Response time could be better."
+          },
+          {
+            "review_id": "147",
+            "review_text": "Support is always available."
+          },
+          {
+            "review_id": "158",
+            "review_text": "Helpdesk solved my problem quickly."
+          }
+        ]
+      },
+      {
+        "category_name": "Pricing & Value",
+        "category_summary": "Comments about cost, subscription plans, perceived value, and affordability.",
+        "assigned_reviews": [
+          {
+            "review_id": "5",
+            "review_text": "Great value for the price."
+          },
+          {
+            "review_id": "16",
+            "review_text": "Too expensive for what it offers."
+          },
+          {
+            "review_id": "27",
+            "review_text": "Subscription plans are confusing."
+          },
+          {
+            "review_id": "38",
+            "review_text": "Worth every penny."
+          },
+          {
+            "review_id": "49",
+            "review_text": "Pricing is fair compared to competitors."
+          },
+          {
+            "review_id": "60",
+            "review_text": "Wish there was a free tier."
+          },
+          {
+            "review_id": "71",
+            "review_text": "Not sure if it's worth the cost."
+          },
+          {
+            "review_id": "82",
+            "review_text": "Affordable and feature-rich."
+          },
+          {
+            "review_id": "93",
+            "review_text": "Too many hidden fees."
+          },
+          {
+            "review_id": "104",
+            "review_text": "Pricing structure is transparent."
+          },
+          {
+            "review_id": "115",
+            "review_text": "Discounts for students would be nice."
+          },
+          {
+            "review_id": "126",
+            "review_text": "Value for money is excellent."
+          },
+          {
+            "review_id": "137",
+            "review_text": "Subscription auto-renewal is annoying."
+          },
+          {
+            "review_id": "148",
+            "review_text": "Good price for what you get."
+          },
+          {
+            "review_id": "159",
+            "review_text": "Not happy with the price increase."
+          }
+        ]
+      },
+      {
+        "category_name": "Security & Privacy",
+        "category_summary": "Feedback regarding data protection, privacy policies, and security features.",
+        "assigned_reviews": [
+          {
+            "review_id": "6",
+            "review_text": "App feels secure, no privacy concerns."
+          },
+          {
+            "review_id": "17",
+            "review_text": "Would like more control over my data."
+          },
+          {
+            "review_id": "28",
+            "review_text": "Privacy policy is clear and easy to understand."
+          },
+          {
+            "review_id": "39",
+            "review_text": "Concerned about data sharing with third parties."
+          },
+          {
+            "review_id": "50",
+            "review_text": "Two-factor authentication is a great addition."
+          },
+          {
+            "review_id": "61",
+            "review_text": "Wish there was end-to-end encryption."
+          },
+          {
+            "review_id": "72",
+            "review_text": "Security updates are frequent."
+          },
+          {
+            "review_id": "83",
+            "review_text": "Not sure how my data is used."
+          },
+          {
+            "review_id": "94",
+            "review_text": "App asks for too many permissions."
+          },
+          {
+            "review_id": "105",
+            "review_text": "No issues with privacy so far."
+          },
+          {
+            "review_id": "116",
+            "review_text": "Security features are robust."
+          },
+          {
+            "review_id": "127",
+            "review_text": "Would like to see more transparency."
+          },
+          {
+            "review_id": "138",
+            "review_text": "Privacy settings are easy to configure."
+          },
+          {
+            "review_id": "149",
+            "review_text": "Concerned about recent data breach."
+          },
+          {
+            "review_id": "160",
+            "review_text": "App respects user privacy."
+          }
+        ]
+      },
+      {
+        "category_name": "Integration & Compatibility",
+        "category_summary": "Comments about how well the product works with other tools, platforms, or devices.",
+        "assigned_reviews": [
+          {
+            "review_id": "7",
+            "review_text": "Works seamlessly with my calendar app."
+          },
+          {
+            "review_id": "18",
+            "review_text": "Integration with Slack is buggy."
+          },
+          {
+            "review_id": "29",
+            "review_text": "Compatible with all my devices."
+          },
+          {
+            "review_id": "40",
+            "review_text": "Would like integration with Google Drive."
+          },
+          {
+            "review_id": "51",
+            "review_text": "Syncs perfectly across platforms."
+          },
+          {
+            "review_id": "62",
+            "review_text": "Doesn't work on my tablet."
+          },
+          {
+            "review_id": "73",
+            "review_text": "Integration options are limited."
+          },
+          {
+            "review_id": "84",
+            "review_text": "Works well with other apps."
+          },
+          {
+            "review_id": "95",
+            "review_text": "No issues with compatibility."
+          },
+          {
+            "review_id": "106",
+            "review_text": "Would like more third-party integrations."
+          },
+          {
+            "review_id": "117",
+            "review_text": "Some integrations are hard to set up."
+          },
+          {
+            "review_id": "128",
+            "review_text": "Syncing is fast and reliable."
+          },
+          {
+            "review_id": "139",
+            "review_text": "Doesn't support my device."
+          },
+          {
+            "review_id": "150",
+            "review_text": "Integration with Outlook is great."
+          },
+          {
+            "review_id": "161",
+            "review_text": "Compatibility with older devices is poor."
+          }
+        ]
+      },
+      {
+        "category_name": "Content & Resources",
+        "category_summary": "Feedback about documentation, tutorials, help articles, and educational resources.",
+        "assigned_reviews": [
+          {
+            "review_id": "8",
+            "review_text": "Tutorials are very helpful for beginners."
+          },
+          {
+            "review_id": "19",
+            "review_text": "Documentation is lacking in detail."
+          },
+          {
+            "review_id": "30",
+            "review_text": "Help articles are easy to follow."
+          },
+          {
+            "review_id": "41",
+            "review_text": "Would like more video guides."
+          },
+          {
+            "review_id": "52",
+            "review_text": "Content is well-organized."
+          },
+          {
+            "review_id": "63",
+            "review_text": "Not enough resources for advanced users."
+          },
+          {
+            "review_id": "74",
+            "review_text": "FAQ section is comprehensive."
+          },
+          {
+            "review_id": "85",
+            "review_text": "Documentation needs updating."
+          },
+          {
+            "review_id": "96",
+            "review_text": "Help center is easy to navigate."
+          },
+          {
+            "review_id": "107",
+            "review_text": "Would appreciate more examples."
+          },
+          {
+            "review_id": "118",
+            "review_text": "Content is clear and concise."
+          },
+          {
+            "review_id": "129",
+            "review_text": "No tutorials for new features."
+          },
+          {
+            "review_id": "140",
+            "review_text": "Resources are very helpful."
+          },
+          {
+            "review_id": "151",
+            "review_text": "Documentation is confusing."
+          },
+          {
+            "review_id": "162",
+            "review_text": "Would like more in-depth guides."
+          }
+        ]
+      },
+      {
+        "category_name": "Accessibility",
+        "category_summary": "Feedback about how accessible the product is for users with disabilities or special needs.",
+        "assigned_reviews": [
+          {
+            "review_id": "9",
+            "review_text": "App works well with screen readers."
+          },
+          {
+            "review_id": "20",
+            "review_text": "Needs better support for colorblind users."
+          },
+          {
+            "review_id": "31",
+            "review_text": "Accessibility options are easy to find."
+          },
+          {
+            "review_id": "42",
+            "review_text": "Font size adjustment is helpful."
+          },
+          {
+            "review_id": "53",
+            "review_text": "Not enough accessibility features."
+          },
+          {
+            "review_id": "64",
+            "review_text": "Voice commands work flawlessly."
+          },
+          {
+            "review_id": "75",
+            "review_text": "Would like more keyboard shortcuts."
+          },
+          {
+            "review_id": "86",
+            "review_text": "App is not usable for visually impaired users."
+          },
+          {
+            "review_id": "97",
+            "review_text": "Accessibility settings are limited."
+          },
+          {
+            "review_id": "108",
+            "review_text": "Great job on accessibility improvements."
+          },
+          {
+            "review_id": "119",
+            "review_text": "Needs better support for hearing impaired."
+          },
+          {
+            "review_id": "130",
+            "review_text": "Accessibility documentation is helpful."
+          },
+          {
+            "review_id": "141",
+            "review_text": "App is inclusive for all users."
+          },
+          {
+            "review_id": "152",
+            "review_text": "Would like more language options for accessibility."
+          },
+          {
+            "review_id": "163",
+            "review_text": "Accessibility features are lacking."
+          }
+        ]
+      }
+    ],
+    "outlier_reviews": [
+      {
+        "review_id": "10",
+        "review_text": "Not sure what this app is supposed to do."
+      },
+      {
+        "review_id": "21",
+        "review_text": "I just downloaded it, haven't used it yet."
+      },
+      {
+        "review_id": "32",
+        "review_text": "No comments."
+      },
+      {
+        "review_id": "43",
+        "review_text": "N/A."
+      },
+      {
+        "review_id": "54",
+        "review_text": "Can't say much, only used once."
+      },
+      {
+        "review_id": "65",
+        "review_text": "No opinion yet."
+      },
+      {
+        "review_id": "76",
+        "review_text": "Still exploring the app."
+      },
+      {
+        "review_id": "87",
+        "review_text": "Not enough experience to review."
+      },
+      {
+        "review_id": "98",
+        "review_text": "Just installed, will update later."
+      },
+      {
+        "review_id": "109",
+        "review_text": "No feedback at this time."
+      },
+      {
+        "review_id": "120",
+        "review_text": "Haven't tried all features yet."
+      },
+      {
+        "review_id": "131",
+        "review_text": "Too early to tell."
+      },
+      {
+        "review_id": "142",
+        "review_text": "No issues so far, but haven't used much."
+      },
+      {
+        "review_id": "153",
+        "review_text": "Can't comment yet."
+      },
+      {
+        "review_id": "164",
+        "review_text": "Will review after more use."
+      }
+    ]
+  }
+]
